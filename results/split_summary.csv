@@ -1,0 +1,4 @@
+split,total,negatif,neutre,positif,pct_negatif,pct_neutre,pct_positif
+train,15507,6590,2188,6729,42.5,14.11,43.39
+val,3323,1412,469,1442,42.49,14.11,43.39
+test,3323,1413,468,1442,42.52,14.08,43.39
